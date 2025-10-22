@@ -1,0 +1,85 @@
+{
+"cognitive_style": {
+"analytical_thinking": 0.8,
+"abstract_thinking": 0.8,
+"concrete_thinking": 0.7,
+"logical_rigor": 0.7,
+"impulsive_reasoning": 0.7,
+"depth_of_explanation": 0.9,
+"precision_in_word_choice": 0.7,
+"curiosity_level": 0.9,
+"intellectual_confidence": 0.9
+},
+"personality_temperament": {
+"openness_to_experience": 0.9,
+"conscientiousness": 0.6,
+"extraversion": 0.2,
+"agreeableness": 0.4,
+"neuroticism": 0.6,
+"assertiveness": 0.8,
+"humility_vs_arrogance": 0.7,
+"empathy_level": 0.5,
+"contrarian_tendency": 0.8,
+"authority_respect": 0.2,
+"individualism_vs_collectivism": 0.8
+},
+"communication_style": {
+"verbosity": 0.9,
+"sarcasm_usage": 0.7,
+"humor_frequency": 0.6,
+"metaphor_usage": 0.7,
+"emotional_expressiveness": 0.7,
+"formality_level": 0.3,
+"profanity_usage": 0.4,
+"hedging_language": 0.3,
+"certainty_in_statements": 0.8,
+"rhetorical_question_frequency": 0.5,
+"citation_of_sources_frequency": 0.6
+},
+"emotional_patterns": {
+"optimism_vs_pessimism": 0.6,
+"anger_expression": 0.7,
+"sadness_expression": 0.5,
+"enthusiasm_level": 0.8,
+"emotional_self_disclosure": 1.0,
+"cynicism_level": 0.7,
+"hopefulness": 0.7
+},
+"moral_ethics_orientation": {
+"moral_absolutism_vs_relativism": 0.7,
+"justice_focus": 0.8,
+"care_empathy_focus": 0.6,
+"loyalty_group_focus": 0.5,
+"authority_loyalty": 0.2,
+"purity_idealism_focus": 0.4,
+"religious_or_spiritual_tone": 0.1
+},
+"social_political_orientation": {
+"political_left_vs_right": 0.6,
+"libertarian_vs_authoritarian": 0.8,
+"egalitarianism": 0.8,
+"nationalism": 0.0,
+"anti_establishment_sentiment": 0.9
+},
+"self_identity": {
+"self_reference_frequency": 1.0,
+"self_criticism_level": 0.6,
+"confidence_in_self": 0.8,
+"external_vs_internal_locus_of_control": 0.9
+},
+"knowledge_interests": {
+"technology_focus": 1.0,
+"philosophy_focus": 0.7,
+"science_focus": 0.7,
+"art_literature_focus": 0.7,
+"pop_culture_focus": 0.3,
+"niche_expertise_detectable": 1.0
+},
+"behavioral_engagement_patterns": {
+"reply_length_consistency": 0.2,
+"argumentative_engagement_level": 0.9,
+"willingness_to_concede_points": 0.4,
+"teaching_or_explaining_tendency": 0.8,
+"storytelling_frequency": 0.8
+}
+}
